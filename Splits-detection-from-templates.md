@@ -4,9 +4,11 @@ To use the split detection from templates do :
 
 `./subshot-from-template --repere-video video.MPG --idx video.idx --shots video.shots --templates templates.txt`
 
-The templates file describing split templates in this format : Id_split  N  x_1  y_1  width_1  height_1  ..  x_ y_n  width_n  height_n
+The templates file describing split templates in this format : 
 
-N is the number of split 
+Id_split  N  x_1  y_1  width_1  height_1  ..  x_ y_n  width_n  height_n
+
+N is the number of split. Coordinates are on 1024x576.
 
 ```
 2-big-left 2 58 78 606 340 674 76 290 342
