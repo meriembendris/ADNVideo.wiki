@@ -23,7 +23,7 @@ Options:
 
 ##  View Shot boundaries
 
-Takes a frame number or time and shows the for frames before and after the specifed frame :
+Takes a frame number or time and shows the four frames before and after the specifed frame :
 
 `./view-shot-boundaries --video video.MPG`
 
