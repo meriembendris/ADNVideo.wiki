@@ -1,1 +1,1 @@
-Split detection from templates
+# Split detection from templates module
