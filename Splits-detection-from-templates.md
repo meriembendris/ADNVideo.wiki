@@ -6,7 +6,7 @@ To use the split detection from templates do :
 
 The templates file describing split templates in this format : 
 
-Id_split  N  x_1  y_1  width_1  height_1  ..  x_ y_n  width_n  height_n
+`Id_split  N  x_1  y_1  width_1  height_1  ..  x_ y_n  width_n  height_n`
 
 N is the number of split. Coordinates are on 1024x576.
 
