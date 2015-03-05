@@ -3,10 +3,9 @@
 
 ##  Shot boundary detection
 
-Shot boundarie detection based on **put ref. Return shot boundaries on the console output. 
+Shot boundarie detection based on **put ref. 
 
-To use the detector do :
-
+To use the shot boundary detector do :
 
 `./shot-boundary-detector --video video.MPG`
 
