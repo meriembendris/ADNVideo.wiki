@@ -27,3 +27,4 @@ Takes a frame number or time and shows the four frames before and after the spec
 
 `./view-shot-boundaries --video video.MPG`
 
+![toto](https://github.com/meriembendris/opencv-utils/blob/master/images/view-boundaries-example.png?raw=true)
