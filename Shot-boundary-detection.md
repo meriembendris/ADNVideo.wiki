@@ -1,4 +1,4 @@
-###  1. Shot boundary detection
+###  Shot boundary detection
 `./shot-boundary-detector --video video.MPG`
 
 Returns shot boundaries detected on the console output as :
