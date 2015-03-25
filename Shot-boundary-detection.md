@@ -21,6 +21,8 @@ Other options :
 
 `--window` specify the size of the window search (default 9)
 
+`--scale` specify the image scale (default 1.0)
+
 ***
 
 ##  View Shot boundaries
@@ -32,4 +34,7 @@ Input : frame number or time. Output: plot four frames before/after the specifed
 ![toto](https://github.com/meriembendris/opencv-utils/blob/master/images/view-boundaries-example.png?raw=true)
 
 ## Optimization and time consuming : 
-Change the window search size and image scale. It is also possible to specify values of the window search size and the image scale in the configuration file configure/configure.cfg
+To reduce time computation, change the window search size and image scale using options. 
+It is also possible to specify the window size and image scale in the configuration file configure/configure.cfg
+For more optimization, refer to the "shot-boundary-detector.cc". Change the opencv resizing function to CV_INTER_NN.
+
