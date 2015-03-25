@@ -30,3 +30,5 @@ Input : frame number or time. Output: plot four frames before/after the specifed
 `./view-shot-boundaries --video video.MPG`
 
 ![toto](https://github.com/meriembendris/opencv-utils/blob/master/images/view-boundaries-example.png?raw=true)
+
+PS: we can specify values of the window search size and the image scale in the configuration file configure/configure.cfg
