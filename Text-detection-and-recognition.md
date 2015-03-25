@@ -7,8 +7,18 @@ To use the text detector do :
 `./tess-ocr-detector --video Video.MPG`
 
 
-Output format :
-_Video_name start_time end_time shot shot_Id start_frame end_frame middle_frame start_time end_time middle_time score_. Score is the break distance.
+Output XML format : 
+```
+<box>
+  <position_X> 390 </position_X>
+  <position_Y> 458 </position_Y>
+  <time> 0.36 </time>
+  <width> 236 </width>
+  <height> 22 </height>
+  <confidence> 0.71 </confidence>
+  <text> ICI TEXT </text>
+</box>
+```
 
 
 Other options :
