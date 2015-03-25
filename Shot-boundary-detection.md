@@ -34,7 +34,7 @@ Input : frame number or time. Output: plot four frames before/after the specifed
 ![toto](https://github.com/meriembendris/opencv-utils/blob/master/images/view-boundaries-example.png?raw=true)
 
 ## Optimization and time consuming : 
-To reduce time computation, change the window search size and image scale using options. 
-It is also possible to specify the window size and image scale in the configuration file configure/configure.cfg
-For more optimization, refer to the "shot-boundary-detector.cc". Change the opencv resizing function to CV_INTER_NN.
+To reduce time computation, change the window search size and image scale using options. For more optimization, refer to the _"shot-boundary-detector.cc"_. Change the opencv resizing function to CV_INTER_NN.
 
+
+It is also possible to specify the window size and image scale in the configuration file _configure/configure.cfg_. 
