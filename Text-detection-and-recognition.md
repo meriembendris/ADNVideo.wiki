@@ -2,11 +2,26 @@
 
 Detect automatically text boxes in frames and apply Tesseract OCR tool for text recognition.
 
+To use the text detector do :
+
+`./tess-ocr-detector --video Video.MPG`
 
 
-`./tess-ocr-detector --video Video.MPG --data tessdata --mask mask1.png --lang fra`
+Output format :
+_Video_name start_time end_time shot shot_Id start_frame end_frame middle_frame start_time end_time middle_time score_. Score is the break distance.
 
 
+Other options :
+
+`--data` specify tessdata directory (default /usr/share/tesseract-ocr/tessdata/)
+
+`--lang` specify tesseract model language (default fra)
+
+`--mask` use image mask for text box search
+
+`--ignore-accents` do not predict letters with diacritics
+
+`--show` show text boxs beeing processed
 
 
 
