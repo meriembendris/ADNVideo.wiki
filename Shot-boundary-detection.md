@@ -31,5 +31,5 @@ Input : frame number or time. Output: plot four frames before/after the specifed
 
 ![toto](https://github.com/meriembendris/opencv-utils/blob/master/images/view-boundaries-example.png?raw=true)
 
-## Optimization and time consuming :  
-It is also possible to specify values of the window search size and the image scale in the configuration file configure/configure.cfg
+## Optimization and time consuming : 
+Change the window search size and image scale. It is also possible to specify values of the window search size and the image scale in the configuration file configure/configure.cfg
