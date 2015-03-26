@@ -27,7 +27,8 @@ Output XML format :
   <height> 24 </height>
   <confidence> 0.82 </confidence>
   <text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </text>
-</box>```
+</box>
+```
 
 
 Other options :
