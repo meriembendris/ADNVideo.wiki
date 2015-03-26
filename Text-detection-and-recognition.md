@@ -10,7 +10,8 @@ To use the text detector do :
 `./tess-ocr-detector --video Video.MPG`
 
 Output XML format : 
-```<box>
+```
+<box>
   <time> 90.016 </time>
   <position_X> 168 </position_X>
   <position_Y> 443 </position_Y>
