@@ -39,6 +39,11 @@ Other options :
 ##  Text box detection and tracking
 
 Text boxes are detected following the method described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf)
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/BFMTV_BFMStory_2011-11-28_175800_2250.png)
+
+
+
+
 
 
  
