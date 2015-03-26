@@ -2,6 +2,12 @@
 
 Detect automatically text boxes in frames and apply Tesseract OCR tool for text recognition.
 
+
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/BFMTV_BFMStory_2011-11-28_175800_2250.png)
+
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
+
 To use the text detector do :
 
 `./tess-ocr-detector --video Video.MPG`
@@ -27,9 +33,6 @@ Output XML format :
   <confidence> 0.82 </confidence>
   <text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </text>
 </box>
-
-
-
 ```
 
 
@@ -51,10 +54,6 @@ Other options :
 ##  Text box detection and tracking
 
 Text boxes are detected following the method described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf)
-![](https://github.com/meriembendris/opencv-utils/blob/master/images/BFMTV_BFMStory_2011-11-28_175800_2250.png)
-
-![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
-![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
 
 
 
