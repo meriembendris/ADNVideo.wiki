@@ -10,14 +10,26 @@ To use the text detector do :
 Output XML format : 
 ```
 <box>
-  <position_X> 390 </position_X>
-  <position_Y> 458 </position_Y>
-  <time> 0.36 </time>
-  <width> 236 </width>
-  <height> 22 </height>
-  <confidence> 0.71 </confidence>
-  <text> ICI TEXT </text>
+  <time> 90.016 </time>
+  <position_X> 168 </position_X>
+  <position_Y> 443 </position_Y>
+  <width> 523 </width>
+  <height> 24 </height>
+  <confidence> 0.78 </confidence>
+  <text> HAUSSE DU CHOMAGE EN OCTOBRE: LESYCHEFS </text>
 </box>
+<box>
+  <time> 90.016 </time>
+  <position_X> 168 </position_X>
+  <position_Y> 469 </position_Y>
+  <width> 557 </width>
+  <height> 24 </height>
+  <confidence> 0.82 </confidence>
+  <text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </text>
+</box>
+
+
+
 ```
 
 
@@ -41,6 +53,8 @@ Other options :
 Text boxes are detected following the method described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf)
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/BFMTV_BFMStory_2011-11-28_175800_2250.png)
 
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
 
 
 
