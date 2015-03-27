@@ -3,7 +3,7 @@
 
 ##  Shot boundary detection
 
-Shot boundarie detection based on **put ref. 
+Shot boundaries based on peaks detection in HSV histograms distances on a window.
 
 To use the shot boundary detector do :
 
