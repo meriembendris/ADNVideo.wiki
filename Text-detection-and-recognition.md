@@ -53,7 +53,7 @@ Other options :
 
 Text boxes are detected following the method described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using the method and a down mask.
 
-./generate-mask  input.png mask.png 
+`./generate-mask  input.png mask.png`
 
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
