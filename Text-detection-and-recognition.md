@@ -34,11 +34,13 @@ Output XML format :
 
 Other options :
 
+`--step` specify processing every step frame (default 1)
+
 `--data` specify tessdata directory (default /usr/share/tesseract-ocr/tessdata/)
 
-`--lang` specify tesseract model language (default fra)
-
 `--mask` use image mask for text box search
+
+`--lang` specify tesseract model language (default fra)
 
 `--ignore-accents` do not predict letters with diacritics
 
@@ -50,13 +52,14 @@ Other options :
 ##  Text box detection and tracking
 
 Text boxes are detected following the method described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using the method and a down mask.
+
+./generate-mask  input.png mask.png 
+
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
 
 
 
 
-
- 
-
 ##  Text recognition
+Based on TESSERACT
