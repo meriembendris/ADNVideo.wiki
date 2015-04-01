@@ -37,25 +37,24 @@ Other options :
 `--show` show text boxs beeing processed
 
 ##  Generate masks
-script that generates mask. Input : image and an output filename. Output: save the mask in the output filename. Draw a rectangle using the mouse and use the right click to confirm.
+
+Generate masks for text boxes search (white on the region, black everywhere else).
+
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/test_mask.png)
+
+
+Input : image and an output filename. Output: save the mask in the output filename. Draw a rectangle using the mouse and use the right click to confirm. To generate the mask do :
 
 `./generate-mask  input.png mask.png`
 
 
-
-
-
-
-
 ###  Text box detection
 
-Text boxes detcetion method based on coarse detection is described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using the method and a down mask.
+Text boxes detection method based on coarse detection is described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using the method and a down mask.
 
-![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
 
-
-
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
 
 ###  Text recognition
-Based on TESSERACT
+Based on TESSERACT toolbox. 
