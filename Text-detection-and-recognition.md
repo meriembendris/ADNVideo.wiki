@@ -36,6 +36,7 @@ Other options :
 
 `--show` show text boxs beeing processed
 
+It is also possible to specify the processing step in the configuration file configure/configure.cfg
 ##  Generate masks
 
 Generate masks for text boxes search (white on the region, black everywhere else).
@@ -58,3 +59,4 @@ Text boxes detection method based on coarse detection is described in the paper 
 
 ###  Text recognition
 Based on TESSERACT toolbox. 
+
