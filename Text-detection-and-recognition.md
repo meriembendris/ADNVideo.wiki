@@ -51,7 +51,7 @@ Input : image and an output filename. Output: save the mask in the output filena
 
 ###  Text box detection
 
-Text boxes detection method based on coarse detection is described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using this method and the mask.
+Text boxes detection method based on coarse detection is described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). Results of text boxes detection for the previous frame are :
 
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
 
