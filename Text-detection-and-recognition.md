@@ -1,4 +1,3 @@
-# The text detection module
 
 Detect automatically text boxes in frames and apply Tesseract OCR tool for text recognition.
 
