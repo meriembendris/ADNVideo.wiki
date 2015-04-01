@@ -14,15 +14,6 @@ Output XML format :
 <box>
   <time> 90.016 </time>
   <position_X> 168 </position_X>
-  <position_Y> 443 </position_Y>
-  <width> 523 </width>
-  <height> 24 </height>
-  <confidence> 0.78 </confidence>
-  <text> HAUSSE DU CHOMAGE EN OCTOBRE: LESYCHEFS </text>
-</box>
-<box>
-  <time> 90.016 </time>
-  <position_X> 168 </position_X>
   <position_Y> 469 </position_Y>
   <width> 557 </width>
   <height> 24 </height>
@@ -30,7 +21,6 @@ Output XML format :
   <text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </text>
 </box>
 ```
-
 
 Other options :
 
@@ -46,14 +36,20 @@ Other options :
 
 `--show` show text boxs beeing processed
 
-
-
-
-##  Text box detection and tracking
-
-Text boxes are detected following the method described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using the method and a down mask.
+##  Generate masks
+script that generates mask. Input : image and an output filename. Output: save the mask in the output filename. Draw a rectangle using the mouse and use the right click to confirm.
 
 `./generate-mask  input.png mask.png`
+
+
+
+
+
+
+
+###  Text box detection
+
+Text boxes detcetion method based on coarse detection is described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using the method and a down mask.
 
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
@@ -61,5 +57,5 @@ Text boxes are detected following the method described in the paper [From Text D
 
 
 
-##  Text recognition
+###  Text recognition
 Based on TESSERACT
