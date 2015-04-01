@@ -36,7 +36,7 @@ Other options :
 
 `--show` show text boxs beeing processed
 
-It is also possible to specify the processing step in the configuration file configure/configure.cfg
+It is also possible to specify the processing step in the configuration file _configure/configure.cfg_
 ##  Generate masks
 
 Generate masks for text boxes search (white on the region, black everywhere else).
@@ -51,12 +51,11 @@ Input : image and an output filename. Output: save the mask in the output filena
 
 ###  Text box detection
 
-Text boxes detection method based on coarse detection is described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using the method and a down mask.
+Text boxes detection method based on coarse detection is described in the paper [From Text Detection in Videos to Person Identification](http://mrim.imag.fr/johann.poignant/pdf/POIGNANT--ICME--2012.pdf). See example of text boxes detected using this method and the mask.
 
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test2.png)
 
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/ocr_test1.png)
 
 ###  Text recognition
-Based on TESSERACT toolbox. 
-
+Based on the [TESSERACT](http://code.google.com/p/tesseract-ocr/) toolbox. 
