@@ -1,5 +1,5 @@
 
-`tess-ocr-detector` localizes automatically text boxes in frames and applies Tesseract OCR for text recognition.
+`tess-ocr-detector` localizes automatically text boxes in frames and applies Tesseract OCR for  banner's text recognition.
 
 ![](https://github.com/meriembendris/opencv-utils/blob/master/images/BFMTV_BFMStory_2011-11-28_175800_2250.png)
 
