@@ -11,12 +11,12 @@ Output XML format :
 ```
 <box>
   <Time> 90.016 </time>
-  <Position_X> 168 </position_X>
-  <Position_Y> 469 </position_Y>
-  <Width> 557 </width>
-  <Height> 24 </height>
-  <Confidence> 0.82 </confidence>
-  <Text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </text>
+  <Position_X> 168 </Position_X>
+  <Position_Y> 469 </Position_Y>
+  <Width> 557 </Width>
+  <Height> 24 </Height>
+  <Confidence> 0.82 </Confidence>
+  <Text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </Text>
 </box>
 ```
 
