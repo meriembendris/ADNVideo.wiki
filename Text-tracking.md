@@ -1,6 +1,6 @@
 
-`tracking-tess-ocr-detector` tracks OCR text boxes in consecutive frames.
-
+`tracking-tess-ocr-detector` tracks OCR text boxes detected by the `tess-ocr-detector` in consecutive frames. 
+The tracker is based on geometrical matching and Levenshtein distance.
 To use the text tracker do :
 
 `./tess-ocr-detector --input ocr-results.xml --output tracked-ocr-results.xml`
@@ -22,3 +22,5 @@ Output XML format :
 Other options :
 
 `--output` specify the output XML file (default ocr_results.xml)
+
+
