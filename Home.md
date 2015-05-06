@@ -11,7 +11,7 @@ This tool is developed for TV broadcast analysis.  Available tools :
 
 ###OCR processing tools :
 - [Text detection and recognition](https://github.com/meriembendris/opencv-utils/wiki/Text-detection-and-recognition) 
-
+- [Text tracking](https://github.com/meriembendris/opencv-utils/wiki/Text-tracking)
 
 
 
