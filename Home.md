@@ -2,16 +2,18 @@
 
 This tool is developed for TV broadcast analysis.  Available tools : 
 
-###Shot processing tools :
+###Shot processing tools:
 
 - [Shot boundary detection](https://github.com/meriembendris/opencv-utils/wiki/Shot-boundary-detection)
 - [Split detection from templates](https://github.com/meriembendris/opencv-utils/wiki/Split-detection-from-templates#split-detection-from-templates-module)
+- Shot classification
 
 
 
-###OCR processing tools :
+###OCR processing tools:
 - [Text detection and recognition](https://github.com/meriembendris/opencv-utils/wiki/Text-detection-and-recognition) 
 - [Text tracking](https://github.com/meriembendris/opencv-utils/wiki/Text-tracking)
 
+###Face detection and tracking:
 
 
