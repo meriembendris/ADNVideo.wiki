@@ -5,18 +5,18 @@
 
 To use the text detector do :
 
-`./tess-ocr-detector --video Video.MPG`
+`./tess-ocr-detector --video Video.MPG --output ocr-results.xml`
 
 Output XML format : 
 ```
 <box>
-  <time> 90.016 </time>
-  <position_X> 168 </position_X>
-  <position_Y> 469 </position_Y>
-  <width> 557 </width>
-  <height> 24 </height>
-  <confidence> 0.82 </confidence>
-  <text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </text>
+  <Time> 90.016 </time>
+  <Position_X> 168 </position_X>
+  <Position_Y> 469 </position_Y>
+  <Width> 557 </width>
+  <Height> 24 </height>
+  <Confidence> 0.82 </confidence>
+  <Text> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </text>
 </box>
 ```
 
