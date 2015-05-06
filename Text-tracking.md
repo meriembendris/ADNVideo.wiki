@@ -1,11 +1,12 @@
 
-`tracking-tess-ocr-detector` tracks OCR text boxes detected by the `tess-ocr-detector` in consecutive frames. 
-The tracker is based on geometrical matching and Levenshtein distance.
-To use the text tracker do :
+`tracking-tess-ocr-detector` tracks OCR text boxes detected by the [tess-ocr-detector](https://github.com/meriembendris/opencv-utils/wiki/Text-detection-and-recognition) in consecutive frames. 
+The tracker is based on geometrical matching and _Levenshtein_ distance.
+
+To use the text tracker do:
 
 `./tess-ocr-detector --input ocr-results.xml --output tracked-ocr-results.xml`
 
-Output XML format : 
+Output XML format: 
 ```
 <box>
   <Start> 90.016 </Start>
