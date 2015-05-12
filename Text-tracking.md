@@ -4,7 +4,7 @@ The tracker is based on geometrical matching and _Levenshtein_ distance.
 
 To use the text tracker do:
 
-`./tess-ocr-detector --input ocr-results.xml --output tracked-ocr-results.xml`
+`./tracking-tess-ocr-detector --input ocr-results.xml --output tracked-ocr-results.xml`
 
 Output XML format: 
 ```
