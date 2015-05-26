@@ -10,7 +10,7 @@ To use the text detector do :
 Output XML format : 
 ```
 <box>
-  <Time> 90.016 </time>
+  <Time> 90.016 </Time>
   <Position_X> 168 </Position_X>
   <Position_Y> 469 </Position_Y>
   <Width> 557 </Width>
