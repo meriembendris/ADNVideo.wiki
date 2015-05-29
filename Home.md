@@ -15,5 +15,5 @@ This tool is developed for TV broadcast analysis.  Available tools :
 - [Text tracking](https://github.com/meriembendris/opencv-utils/wiki/Face)
 
 ###Face detection and tracking:
-- [Face detection]() 
+- [Face detection](https://github.com/meriembendris/opencv-utils/wiki/Face-detection) 
 
