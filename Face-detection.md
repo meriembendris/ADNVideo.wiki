@@ -25,10 +25,4 @@ Other options :
 
 `--model` specify the haarcascades model (default /usr/share/opencv/haarcascades/haarcascade_frontalface_alt2.xml)
 
-`--mask` use image mask for text box search
-
-`--lang` specify tesseract model language (default fra)
-
-`--ignore-accents` do not predict letters with diacritics
-
-`--show` show text boxs beeing processed
+`--show` show the video
