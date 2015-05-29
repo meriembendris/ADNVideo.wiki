@@ -3,7 +3,7 @@ The face detector is based on the haar descriptor.
 
 To use the face detector do:
 
-`./face-detector --video video.avi  --model haarcascade_frontalface_alt2.xml
+`./face-detector --video video.avi  --model haarcascade_frontalface_alt2.xml`
 
 Output XML format: 
 ```
