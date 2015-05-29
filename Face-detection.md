@@ -20,3 +20,15 @@ Output XML format:
 Other options :
 
 `--output` specify the output XML file (default face_results.xml)
+
+`--step` specify processing every step frame (default 1)
+
+`--model` specify the haarcascades model (default /usr/share/opencv/haarcascades/haarcascade_frontalface_alt2.xml)
+
+`--mask` use image mask for text box search
+
+`--lang` specify tesseract model language (default fra)
+
+`--ignore-accents` do not predict letters with diacritics
+
+`--show` show text boxs beeing processed
