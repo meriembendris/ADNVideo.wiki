@@ -1,6 +1,9 @@
 # The Face detection module
 The face detector is based on the haar descriptor.
 
+![](https://github.com/meriembendris/opencv-utils/blob/master/images/faceDetection.jpg)
+
+
 To use the face detector do:
 
 `./face-detector --video video.avi  --model haarcascade_frontalface_alt2.xml`
