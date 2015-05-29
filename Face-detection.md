@@ -19,10 +19,12 @@ Output XML format:
 
 Other options :
 
+`--model` specify the haarcascades model (default /usr/share/opencv/haarcascades/haarcascade_frontalface_alt2.xml)
+
 `--output` specify the output XML file (default face_results.xml)
 
 `--step` specify processing every step frame (default 1)
 
-`--model` specify the haarcascades model (default /usr/share/opencv/haarcascades/haarcascade_frontalface_alt2.xml)
+`--threshold` filter faces following skin colour (default 0.0)
 
 `--show` show the video
