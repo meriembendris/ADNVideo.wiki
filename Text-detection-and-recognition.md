@@ -22,13 +22,15 @@ Output XML format :
 
 Other options :
 
-`--step` specify processing every step frame (default 1)
-
 `--data` specify tessdata directory (default /usr/share/tesseract-ocr/tessdata/)
+
+`--lang` specify tesseract model language (default fra)
+
+`--step` specify processing every step frame (default 1)
 
 `--mask` use image mask for text box search
 
-`--lang` specify tesseract model language (default fra)
+`--scale` specify image scale for the OCR process (default 1.0)
 
 `--ignore-accents` do not predict letters with diacritics
 
