@@ -2,7 +2,7 @@ Automatic splits detection based on Sobel Filters and template matching.
 
 To use the split detection from templates do :
 
-`./subshot-from-template --repere-video video.MPG --idx video.idx --shots video.shots --templates templates.txt`
+`./subshot-from-template --video video.MPG --shots video.shots --templates templates.txt`
 
 The templates file describing split templates in this format : 
 
