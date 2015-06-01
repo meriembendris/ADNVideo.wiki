@@ -8,7 +8,8 @@ The templates file describing split templates in this format :
 
 `Id_split  N  x_1  y_1  width_1  height_1  ..  x_ y_n  width_n  height_n`
 
-N is the number of split. Coordinates are on 1024x576.
+N is the number of split. Coordinates are on 1024x576. See the example below:
+
 
 ```
 2-big-left 2 58 78 606 340 674 76 290 342 \
