@@ -9,14 +9,14 @@ To use the text tracker do:
 Output XML format: 
 ```
 <box>
-  <start> 90.016 </start>
-  <end> 101.016 </end>
-  <positionX> 168 </positionX>
-  <positionY> 469 </positionY>
-  <width> 557 </width>
-  <height> 24 </height>
-  <confidence> 0.82 </confidence>
-  <ocr> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </ocr>
+  <start>90.016</start>
+  <end>101.016</end>
+  <positionX>168</positionX>
+  <positionY>469</positionY>
+  <width>557</width>
+  <height>24</height>
+  <confidence>0.82</confidence>
+  <ocr>D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE"</ocr>
 </box>
 ```
 
