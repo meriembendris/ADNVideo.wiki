@@ -4,7 +4,7 @@
 
 To use the text filtering do:
 
-`./bin/run_lif_cleanocr  --input ocr.filtred.xml  --lex lexique.txt  
+`./run_lif_cleanocr --input ocr.filtred.xml  --lex lexique.txt  ` 
 
 Output XML format: 
 ``` 
