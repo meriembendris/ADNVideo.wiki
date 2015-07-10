@@ -16,7 +16,7 @@ Output XML format:
   <width> 557 </width>
   <height> 24 </height>
   <confidence> 0.82 </confidence>
-  <ocr> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </ocr>
+  <ocr> D'ENTREPRISES RECLAMENT UN "PACK ANTICRISE" </ocr>
 </box>
 ```
 
