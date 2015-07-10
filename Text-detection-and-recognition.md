@@ -10,13 +10,13 @@ To use the text detector do :
 Output XML format : 
 ```
 <box>
-  <time> 90.016 </time>
-  <positionX> 168 </positionX>
-  <positionY> 469 </positionY>
-  <width> 557 </width>
-  <height> 24 </height>
-  <confidence> 0.82 </confidence>
-  <ocr> D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE" </ocr>
+  <time>90.016</time>
+  <positionX>168</positionX>
+  <positionY>469</positionY>
+  <width>557</width>
+  <height>24</height>
+  <confidence>0.82</confidence>
+  <ocr>D'ENTREPRISES RECLAMENT UN "PACK ANTIGRISE"</ocr>
 </box>
 ```
 
