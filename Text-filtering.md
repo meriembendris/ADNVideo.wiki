@@ -37,5 +37,5 @@ Other options :
 
 `--confusion` specify confusions file (eg. o p)
 
-`--threshold` specify the filtering threshold (Default 0.4)
+`--threshold` specify the filtering threshold (percentage of sentence to be found in the lexicon)
 
