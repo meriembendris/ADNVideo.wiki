@@ -37,5 +37,5 @@ Other options :
 
 `--confusion` specify confusions file (eg. o p)
 
-`--threshold` 
+`--threshold` specify the filtering threshold (Default 0.4)
 
