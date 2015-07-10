@@ -4,7 +4,7 @@
 
 To use the text filtering do:
 
-`./tracking-tess-ocr-detector --input ocr-results.xml --output tracked-ocr-results.xml`
+`./bin/run_lif_cleanocr  --input ocr.filtred.xml  --lex lexique.txt  
 
 Output XML format: 
 ``` 
@@ -35,6 +35,7 @@ Output XML format:
 
 Other options :
 
-`--output` specify the output XML file (default ocr_results.xml)
+`--confusion` specify confusions file (eg. o p)
 
+`--threshold` 
 
