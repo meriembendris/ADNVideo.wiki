@@ -7,18 +7,18 @@ To use the text filtering do:
 `./tracking-tess-ocr-detector --input ocr-results.xml --output tracked-ocr-results.xml`
 
 Output XML format: 
-```
+``` 
 <box>
-    <Start>134.84</Start>
-    <End>148.04</End>
-    <Position_X>149</Position_X>
-    <Position_Y>451</Position_Y>
-    <Width>644</Width>
-    <Height>23</Height>
-    <Confidence>0.90</Confidence>
-    <ocr>CINO CORPS SANS VIE DE BEBES ONT ETE RETROUVES</ocr>
-    <ocrFiltered>[cinq][corps][sans][vie][de De DE dé][bébés][ont][été][retrouvés retrouves]<ocrFiltered>
-  </box>
+    <Start>14639.24</Start>
+    <End>14639.64</End>
+    <Position_X>213</Position_X>
+    <Position_Y>443</Position_Y>
+    <Width>49</Width>
+    <Height>10</Height>
+    <Confidence>0.78</Confidence>
+    <ocr>L-l-r</ocr>
+    <ocrFiltered>REJECTED<ocrFiltered>
+</box>
 <box>
     <Start>134.84</Start>
     <End>148.04</End>
