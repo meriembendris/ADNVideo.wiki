@@ -1,5 +1,5 @@
 
-`run_lif_cleanocr` cleans the OCR results produced by the [tracking-tess-ocr-detector](https://github.com/meriembendris/ADNVideo/wiki/Text-tracking) or [tess-ocr-detector](https://github.com/meriembendris/opencv-utils/wiki/Text-detection-and-recognition). For each ocr result, the tool checks the grammar. Each word is proposed with its declensions. results between `!` do not match words on the vocabulary. Sentence without any matches are rejected.
+`run_lif_cleanocr` cleans the OCR results produced by the [tracking-tess-ocr-detector](https://github.com/meriembendris/ADNVideo/wiki/Text-tracking) or [tess-ocr-detector](https://github.com/meriembendris/opencv-utils/wiki/Text-detection-and-recognition). For each ocr result, the tool checks the grammar. Each word is proposed with its declensions. Results between `!` do not match words on the vocabulary. Sentence without any match are rejected.
 
 
 To use the text filtering do:
