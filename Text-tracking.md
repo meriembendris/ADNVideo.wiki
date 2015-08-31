@@ -11,6 +11,8 @@ Output XML format:
 <box>
   <start>90.016</start>
   <end>101.016</end>
+  <ratioX>1024</ratioX>
+  <ratioY>576</ratioY>
   <positionX>168</positionX>
   <positionY>469</positionY>
   <width>557</width>
