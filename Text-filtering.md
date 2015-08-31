@@ -9,31 +9,33 @@ To use the text filtering do:
 Output XML format: 
 ``` 
 <box>
-    <Start>14639.24</Start>
-    <End>14639.64</End>
-    <Position_X>213</Position_X>
-    <Position_Y>443</Position_Y>
-    <Width>49</Width>
-    <Height>10</Height>
-    <Confidence>0.78</Confidence>
+    <start>14639.24</start>
+    <end>14639.64</end>
+    <ratioX>1024</ratioX>
+    <ratioY>576</ratioY>
+    <position_X>213</position_X>
+    <position_Y>443</position_Y>
+    <width>49</width>
+    <height>10</height>
+    <confidence>0.78</confidence>
     <ocr>L-l-r</ocr>
     <ocrFiltered>REJECTED<ocrFiltered>
 </box>
 <box>
-    <Start>134.84</Start>
-    <End>148.04</End>
-    <Position_X>149</Position_X>
-    <Position_Y>478</Position_Y>
-    <Width>637</Width>
-    <Height>24</Height>
-    <Confidence>0.91</Confidence>
+    <start>134.84</start>
+    <end>148.04</end>
+    <ratioX>1024</ratioX>
+    <ratioY>576</ratioY>
+    <position_X>149</position_X>
+    <position_Y>478</position_Y>
+    <width>637</width>
+    <height>24</height>
+    <confidence>0.91</confidence>
     <ocr>AU DOMICILE D'UN COUPLE A LOUCHATS, EN GIRONDI</ocr>
     <ocrFiltered>[au][domicile][d'un Dun][couple couplé][À a A A. à][!LOUCHATS,!]['en en][Gironde gironde]<ocrFiltered>
 </box>
 
 ```
-
-
 
 Other options :
 
