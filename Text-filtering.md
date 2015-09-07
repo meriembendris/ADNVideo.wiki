@@ -9,8 +9,8 @@ To use the text filtering do:
 Output XML format: 
 ``` 
 <box>
-    <start>14639.24</start>
-    <end>14639.64</end>
+    <timeStart>14639.24</timeStart>
+    <timeEnd>14639.64</timeEnd>
     <ratioX>1024</ratioX>
     <ratioY>576</ratioY>
     <position_X>213</position_X>
