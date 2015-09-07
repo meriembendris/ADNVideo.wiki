@@ -9,14 +9,23 @@ To use the shot boundary detector do :
 
 `./shot-boundary-detector --video video.MPG`
 
-Output format :
-_Video_name start_time end_time shot shot_Id start_frame end_frame middle_frame start_time end_time middle_time score_. Score is the break distance.
+Output format : 
+```
+<shot>
+  <shotId>19</shotId>
+  <timeStart>44.44</timeStart>
+  <timeEnd>45.96</timeEnd>
+  <frameStart>1110</frameStart>
+  <frameEnd>1148</frameEnd>
+  <score>4.03543</score>
+</shot>
+```
+
+
+Score is the break distance.
 
 
 Other options :
-
-`--repere-video`  MPG video file read with repere-extract-keyframe, requires idx
-
 `--idx`  mapping frame_numbers and times
 
 `--window` specify the size of the window search (default 9)
