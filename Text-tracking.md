@@ -9,8 +9,8 @@ To use the text tracker do:
 Output XML format: 
 ```
 <box>
-  <start>90.016</start>
-  <end>101.016</end>
+  <timeStart>90.016</timeStart>
+  <timeEnd>101.016</timeEnd>
   <ratioX>1024</ratioX>
   <ratioY>576</ratioY>
   <positionX>168</positionX>
